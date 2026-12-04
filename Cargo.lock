@@ -1454,7 +1454,7 @@ dependencies = [
  "inquire",
  "k8s-openapi",
  "kube",
- "metrics",
+ "metrics 0.25.0",
  "metrics-exporter-prometheus",
  "metrics-util",
  "rand 0.10.4",
@@ -1609,6 +1609,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "metrics"
+version = "0.25.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "ddbb68b0f5966fd46a635378ab73f7b65b2023f4e8b2d9cb85bc4c2cc186b395"
+dependencies = [
+ "portable-atomic",
+ "rapidhash",
+]
+
+[[package]]
 name = "metrics-exporter-prometheus"
 version = "0.18.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1622,7 +1632,7 @@ dependencies = [
  "hyper-util",
  "indexmap",
  "ipnet",
- "metrics",
+ "metrics 0.24.6",
  "metrics-util",
  "quanta",
  "rustls",
@@ -1642,7 +1652,7 @@ dependencies = [
  "crossbeam-utils",
  "hashbrown",
  "indexmap",
- "metrics",
+ "metrics 0.24.6",
  "ordered-float 5.1.0",
  "quanta",
  "radix_trie",
